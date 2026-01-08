@@ -1,0 +1,126 @@
+/* Configurações de Cores e Layout */
+:root {
+  --bg-dark: #ffffec;
+  --bg-input: #ffffd7;
+  --text-main: #333;
+  --btn-save: #64a377;
+  --btn-cancel: #ff6961;
+  --color-approved: #b0f2c2;
+  --color-rejected: #ff7c70; /* O vermelho claro que você usa nos CTAs */
+  --color-shopapp: #b0d3f2;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-dark);
+  width: 250px; /* Reduzi a largura total do quadro */
+  padding: 12px;
+  color: var(--text-main);
+  font-family: "Samsung Sharp Sans Medium", "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  text-align: center;
+  font-size: 25px;
+  margin: 0 0 12px 0;
+  letter-spacing: 1px;
+  /* Removido uppercase */
+}
+
+.input-field {
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: 1px solid #c2c269;
+  background: var(--bg-input);
+  color: #333;
+  font-size: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 12px; 
+  text-transform: none; /* Garante que respeite o texto do HTML */
+}
+
+.save { background: var(--btn-save); color: #fff; }
+.replace { background: var(--btn-cancel); color: #fff; }
+
+.section-title {
+  margin: 12px 0 6px;
+  font-size: 15px;
+  font-weight: 800;
+  color: #333;
+  padding-bottom: 2px;
+  text-transform: none; /* Removido uppercase */
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* ESTILIZAÇÃO DOS CTAs */
+.cta {
+  position: relative;
+  width: 92%; /* Diminuí a largura interna */
+  margin: 0 auto 6px auto; /* Centraliza o CTA */
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  color: #1c1c1c;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+/* Cores por categoria */
+.cta.approved { background: var(--color-approved); }
+.cta.rejected { background: var(--color-rejected); }
+.cta.shopapp { background: var(--color-shopapp); }
+
+/* REGRA SOLICITADA: Forçar cor de rejeição (Vermelho) */
+.cta.is-rejected {
+  background: var(--color-rejected) !important;
+}
+
+.cta:hover {
+  filter: brightness(0.5);
+  transform: translateY(-1px);
+}
+
+.cta:active { transform: scale(0.98); }
+
+.copy-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.2;
+}
+
+.cta:hover .copy-icon { opacity: 1; }
+
+.check {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  display: none;
+  color: #1c1c1c;
+}

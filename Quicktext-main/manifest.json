@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "QuickText QA",
+  "description": "Quick QA templates with one click copy",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon.png"
+  },
+  "icons": {
+    "16": "icons/icon.png",
+    "48": "icons/icon.png",
+    "128": "icons/icon.png"
+  },
+  "permissions": ["storage", "clipboardWrite"]
+}
